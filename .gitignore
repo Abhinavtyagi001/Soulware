@@ -1,8 +1,7 @@
 node_modules/
 README.md
-src\guidelines\Guidelines.md
-src\Attributions.md
-src\COMPETITION_HIGHLIGHTS.md
-src\ML_MODEL_DOCUMENTATION.md
-src\README.md
-src\SYSTEM_ARCHITECTURE.md
+Guidelines.md
+Attributions.md
+COMPETITION_HIGHLIGHTS.md
+ML_MODEL_DOCUMENTATION.md
+SYSTEM_ARCHITECTURE.md
